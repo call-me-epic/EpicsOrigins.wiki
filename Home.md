@@ -1,1 +1,1 @@
-Welcome to the EpicsOrigins wiki!
+Welcome to Epic`s Origins wiki! Here you can find developer guide for using features of this addon.
