@@ -1,5 +1,3 @@
-Welcome to Epic`s Origins wiki! Here you can find developer guide for using features of this addon.
-
 # Creating additional models
 
 To create a new model you must create your own java class that extends `PlayerLookModelManager` interface of the addon.
