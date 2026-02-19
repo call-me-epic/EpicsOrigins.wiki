@@ -1,3 +1,14 @@
+# Adding evolution:
+Evolution mechanic is implemented to [origins upgrade](https://origins.readthedocs.io/en/latest/json/upgrade/) feature. All you must do is to add "epicsorigins:end/draconic_evolution" advancement as a condition to upgrade an origin.
+```json
+"upgrades": [
+    {
+        "condition": "epicsorigins:end/draconic_evolution",
+        "origin": "origins_addon:custom_origin"
+    }
+]
+```
+
 # Creating additional models
 
 To create a new model you must create your own java class that extends `PlayerLookModelManager` interface of the addon.
