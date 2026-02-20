@@ -18,6 +18,6 @@ Welcome to Epic`s Origins wiki! Here you can find information about mod and deve
 - Demon - Asura
 
 #### Helpful Links:
-- [Origins mod]([https://github.com/apace100/origins-fabric](https://vk.com/away.php?to=https%3A%2F%2Fgithub.com%2Fapace100%2Forigins-fabric&utf=1))
-- [Fabric Documentation]([https://docs.fabricmc.net/develop/](https://vk.com/away.php?to=https%3A%2F%2Fdocs.fabricmc.net%2Fdevelop%2F&utf=1))
-- [Minecraft wiki: NBT format]([https://minecraft.wiki/w/NBT_format](https://vk.com/away.php?to=https%3A%2F%2Fminecraft.wiki%2Fw%2FNBT_format&utf=1))
+- [Origins mod](https://github.com/apace100/origins-fabric)
+- [Fabric Documentation](https://docs.fabricmc.net/develop/)
+- [Minecraft wiki: NBT format](https://minecraft.wiki/w/NBT_format)
