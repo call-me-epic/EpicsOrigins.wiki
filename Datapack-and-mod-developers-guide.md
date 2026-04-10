@@ -54,6 +54,108 @@ Example:
 }
 ```
 
+### Over time resource power:
+Fields
+| Field | Type | Default | Description |
+|---|---|---|---|
+|`min`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| |The minimum value of the resource.|
+|`max`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| |The maximum value of the resource.|
+|`start_value`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| _optional_ |The value of the resource when the entity first receives the power. If not set, this will be set to the value of the `min` integer field.|
+|`decrement_speed`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| _optional_ |The amount by which the value of the resource will decrease with each tick.|
+|`increment_speed`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| _optional_ |The amount by which the value of the resource will increase with each tick.|
+|`hud_render`|[Hud Render](https://origins.readthedocs.io/en/latest/types/data_types/hud_render/)| _optional_ |Determines how the resource is visualized on the HUD.|
+|`min_action`|[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)| _optional_ |If specified, this action will be executed on the entity whenever the minimum value is reached.|
+|`max_action`|[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)| _optional_ |If specified, this action will be executed on the entity whenever the maximum value is reached.|
+|`lost_action`|[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)| _optional_ |If specified, this action will be executed on the entity whenever the power gets lost or the entity gets killed.|
+|`gain_action`|[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)| _optional_ |If specified, this action will be executed on the entity whenever the power gets gained or the entity gets respawned.|
+
+Example:
+```json
+{
+  "type": "epicsorigins:over_time_resource",
+  "max_action": {
+    "type": "origins:set_on_fire",
+    "duration": 5
+  },
+  "min_action": {
+    "type": "origins:extinguish"
+  },
+  "condition": {
+    "type": "origins:sprinting"
+  },
+  "min": 0,
+  "max": 20,
+  "start_value": 20,
+  "decrement_speed": 2,
+  "increment_speed": 1,
+  "hud_render": {
+    "should_render": false
+  }
+}
+```
+
+### Wolf fear power:
+If the entity has this power wolves will always attack you.
+
+Fields
+
+_None._
+
+Example:
+```json
+{
+  "type": "epicsorigins:wolf_fear"
+}
+```
+
+### Slime movement power:
+If the entity has this power it will bounce from blocks and water like a slime.
+
+Fields
+
+_None._
+
+Example:
+```json
+{
+  "type": "epicsorigins:slime_movement"
+}
+```
+
+# New entity action types usage:
+
+### Grant ability action:
+Fields
+| Field | Type | Default | Description |
+|---|---|---|---|
+|`ability`|[Identifier](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)| |The namespace and ID of the [Player ability](https://origins.readthedocs.io/en/latest/types/data_types/player_ability/) to be granted to the entity.|
+|`source`|[Identifier](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)| |The namespace and ID of the source of the power which grants the ability.|
+
+Example:
+```json
+{
+  "type": "epicsorigins:grant_ability",
+  "ability": "minecraft:invulnerable",
+  "source": "origins_addon:custom_origin"
+}
+```
+
+### Revoke ability action:
+Fields
+| Field | Type | Default | Description |
+|---|---|---|---|
+|`ability`|[Identifier](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)| |The namespace and ID of the [Player ability](https://origins.readthedocs.io/en/latest/types/data_types/player_ability/) to be revoked from the entity.|
+|`source`|[Identifier](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)| |The namespace and ID of the source of the power which revokes the ability.|
+
+Example:
+```json
+{
+  "type": "epicsorigins:revoke_ability",
+  "ability": "minecraft:invulnerable",
+  "source": "origins_addon:custom_origin"
+}
+```
+
 # Creating additional models
 
 To create a new model you must create your own java class that extends `PlayerLookModelManager` interface of the addon.
