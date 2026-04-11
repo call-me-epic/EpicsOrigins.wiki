@@ -198,3 +198,17 @@ public class YourModClient implements ClientModInitializer {
     }
 }
 ```
+
+Now your model is added to the game, but to use it in datapacks we need to register your model type which will show your model using `ModelTypes` util. Write this in the `onInitialize()` method of your mod.
+
+```java
+public class YourMod implements ModInitializer {
+    @Override
+    public void onInitialize() {
+        ModelTypes.register("look/your_identifier", List.of("first_part", "second_part", "custom_model_part"))
+    }
+}
+```
+
+First string is the identifier of your model type (it will be used in the look power in the `model type` field as "epicsorigins:look/your_identifier").
+The second argument is the list path to the ModelPart which will be shown on the player if he has the power.
