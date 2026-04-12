@@ -61,7 +61,7 @@ Fields
 |`min`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| |The minimum value of the resource.|
 |`max`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| |The maximum value of the resource.|
 |`start_value`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| _optional_ |The value of the resource when the entity first receives the power. If not set, this will be set to the value of the `min` integer field.|
-|`decrement_speed`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| _optional_ |The amount by which the value of the resource will decrease with each tick.|
+|`decrement_speed`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| `1` |The amount by which the value of the resource will decrease with each tick. If not set, this will be set to the value of the `decrement_speed` integer field.|
 |`increment_speed`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)| _optional_ |The amount by which the value of the resource will increase with each tick.|
 |`hud_render`|[Hud Render](https://origins.readthedocs.io/en/latest/types/data_types/hud_render/)| _optional_ |Determines how the resource is visualized on the HUD.|
 |`min_action`|[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)| _optional_ |If specified, this action will be executed on the entity whenever the minimum value is reached.|
