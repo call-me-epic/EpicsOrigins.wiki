@@ -122,6 +122,22 @@ Example:
 }
 ```
 
+### Size power:
+Fields
+| Field | Type | Default | Description |
+|---|---|---|---|
+|`size`|[Float](https://origins.readthedocs.io/en/latest/types/data_types/float/)|`1.0`|Size multiplier for hitbox and model.|
+|`width`|[Float](https://origins.readthedocs.io/en/latest/types/data_types/float/)|`0.0`|If value is higher than 0 it replaces base hitbox width.|
+|`height`|[Float](https://origins.readthedocs.io/en/latest/types/data_types/float/)|`0.0`|If value is higher than 0 it replaces base hitbox height.|
+
+Example:
+```json
+{
+    "type": "epicsorigins:size",
+    "size": 0.5
+}
+```
+
 # New entity action types usage:
 
 ### Grant ability action:
